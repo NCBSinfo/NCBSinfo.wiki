@@ -1,5 +1,3 @@
-# Developers Guide
-
 Please follow following guideline while contributing to app development 
 
 ## Nomenclature

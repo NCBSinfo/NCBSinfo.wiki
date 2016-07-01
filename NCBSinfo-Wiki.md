@@ -1,5 +1,3 @@
-# **NCBSinfo Wiki**
-
 NCBSinfo or 'Information about NCBS' is open source project started in December 2015 and growing since then :) 
 
 ## Index

@@ -33,11 +33,11 @@ You are free to create own value file for Strings, Integers, Arrays, Dimensions 
 As code will grow larger, things (code, methods, services etc.) will get messy. Hence try to use simple guidelines while creating new packages or methods. Use these are "Optional" guidelines for the sake of organization. You are free to create your own structure!
 ### Packages
 There are few main packages. Try to make new package withing these categories. 
-*activities : all activity packages will go under this
-*database : all SQLight database related packages
-*preferences : all shared-preferences 
-*background : all background services, broadcast receivers, threads, handlers, network operations etc
-*ui : all ui related elements which are not activities (e.g. custom UI components, helpers, base activities etc)
+ * activities : all activity packages will go under this
+ * database : all SQLight database related packages
+ * preferences : all shared-preferences 
+ * background : all background services, broadcast receivers, threads, handlers, network operations etc
+ * ui : all ui related elements which are not activities (e.g. custom UI components, helpers, base activities etc)
 
 ### Activities 
 All activities should extend 'BaseActivity.java'. You are free to override any method. This is to achieve uniform consistency in UI-UX. Keep all activities and their related classes (e.g. adapters, view holders, models etc) in their separate package. Try to keep all classes local (Except main activity class). This will avoid confusion about methods and their names. 

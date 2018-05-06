@@ -1,5 +1,5 @@
 ## For use of app
-This is **NOT** an official NCBS app* and has been created ONLY for personal use. All the information (except event updates) provided in this application was last updated on 21 June 2016. Though a lot of effort has been taken to curate the information, minor discrepancies may still exist. Developers are not responsible for any such information presented/conveyed through this application. In case of any bug/error(s), please report it to the developers; measures will be taken to rectify the same.
+This is **NOT** an official NCBS app* and has been created ONLY for personal use. Though a lot of effort has been taken to curate the information, minor discrepancies may still exist. Developers are not responsible for any such information presented/conveyed through this application. In case of any bug/error(s), please report it to the developers; measures will be taken to rectify the same.
 
 > *'App' means '[NCBSinfo](https://play.google.com/store/apps/details?id=com.rohitsuratekar.NCBSinfo&hl=en)' app on google play store
 

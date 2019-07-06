@@ -1,3 +1,5 @@
+> Update : This is an outdated version. Development of this app has been halted indefinitely by the original developers. If you are interested in developing this app further, please send pull requests. 
+
 Please follow following guideline while contributing to app development 
 
 ## Nomenclature
